@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #  Financial Q&A System with RAG + Agent Capabilities
 
 This project implements a Retrieval-Augmented Generation (RAG) system with agentic query decomposition to answer financial questions about Google (GOOGL), Microsoft (MSFT), and NVIDIA (NVDA) using their 10-K filings (2022–2024).  
@@ -223,3 +224,7 @@ This project demonstrates:
 * Clean, modular code with fallback mechanisms.
 * Assignment-ready implementation in \~2–3 hours.
 
+=======
+# Build-a-Financial-Q-A-System-with-Agent-Capabilities
+This project implements a Retrieval-Augmented Generation (RAG) system with agentic query decomposition to answer financial questions about Google (GOOGL), Microsoft (MSFT), and NVIDIA (NVDA) using their 10-K filings (2022–2024)
+>>>>>>> 907ca089946d2345c11b54f16e79680aec238d51
