@@ -1,0 +1,14 @@
+requests
+beautifulsoup4
+pdfplumber
+faiss-cpu
+numpy
+groq
+tqdm
+lxml
+nltk
+python-dotenv
+langchain
+chromadb
+sentence-transformers
+
